@@ -1,0 +1,41 @@
+{
+  "client_id": "sunrise-bakery",
+  "business_name": "Sunrise Bakery",
+  "tagline": "Fresh bread and pastries, baked every morning in Johnson City",
+  "contact_email": "owner@example.com",
+  "theme_color": "#c2410c",
+  "products": [
+    {
+      "product_id": "sourdough",
+      "name": "Sourdough Loaf",
+      "description": "Naturally leavened, crusty outside, chewy inside.",
+      "price": 8.50,
+      "image_url": "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=600",
+      "payment_link": "https://buy.stripe.com/test_sourdough"
+    },
+    {
+      "product_id": "croissant-box",
+      "name": "Croissant Box (6)",
+      "description": "Six buttery all-butter croissants.",
+      "price": 15.00,
+      "image_url": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600",
+      "payment_link": "https://buy.stripe.com/test_croissants"
+    },
+    {
+      "product_id": "cinnamon-rolls",
+      "name": "Cinnamon Rolls (4)",
+      "description": "Soft rolls with cream cheese frosting.",
+      "price": 12.00,
+      "image_url": "https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600",
+      "payment_link": "https://buy.stripe.com/test_cinnamon"
+    },
+    {
+      "product_id": "gift-card",
+      "name": "Gift Card",
+      "description": "Good for anything in the shop.",
+      "price": 25,
+      "image_url": "",
+      "payment_link": "https://buy.stripe.com/test_giftcard"
+    }
+  ]
+}
